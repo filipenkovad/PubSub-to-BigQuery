@@ -1,0 +1,13 @@
+# Apache Beam with GCP support
+apache-beam[gcp]==2.54.0
+
+# Google Cloud libraries
+google-cloud-pubsub==2.20.0
+google-cloud-bigquery==3.14.1
+google-cloud-storage==2.14.0
+google-cloud-resource-manager==1.12.0
+google-api-python-client==2.111.0
+
+# Additional utilities
+python-dateutil==2.8.2
+pytz==2024.1
